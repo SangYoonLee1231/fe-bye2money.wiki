@@ -1,6 +1,6 @@
 ## 📁 프로젝트 설계
 
-### 📝 [프로젝트 백로그(해야할 일) 정리]()
+### 📝 [프로젝트 백로그(해야할 일) 정리](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%93%9D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B0%B1%EB%A1%9C%EA%B7%B8(%ED%95%B4%EC%95%BC%ED%95%A0-%EC%9D%BC)-%EC%A0%95%EB%A6%AC)
 
 ### 💻 [컴포넌트 관점에서의 설계]()
 
