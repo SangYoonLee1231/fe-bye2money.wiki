@@ -10,15 +10,15 @@
 
 ## 📁 프로젝트 설계
 
-### 📝 [프로젝트 백로그(해야할 일) 정리](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%93%9D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B0%B1%EB%A1%9C%EA%B7%B8(%ED%95%B4%EC%95%BC%ED%95%A0-%EC%9D%BC)-%EC%A0%95%EB%A6%AC)
+### 📝 [프로젝트 백로그(해야할 일) 작성](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%93%9D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B0%B1%EB%A1%9C%EA%B7%B8(%ED%95%B4%EC%95%BC%ED%95%A0-%EC%9D%BC)-%EC%A0%95%EB%A6%AC)
 
-- 각 기능별로 해야할 일들을 정리합니다.
+- UI 기획서를 바탕으로 각 기능별 해야할 일(스토리 포인트)을 정리합니다.
 
-### 💻 [컴포넌트 관점에서의 설계]()
+### 📂 [프로젝트 디렉토리 설계]()
 
 - 정리한 백로그를 바탕으로 디렉토리 설계와 라우팅 및 URL 설계를 작성합니다.
 
-- UI 기획서를 바탕으로 컴포넌트를 어떻게 나눌 지 설계합나다.
+- 내가 원하는 디렉토리 구조를 생각해보고, 잘 알려진 여러 FE 디렉토리 구조 중 원하는 방식을 취사 선택합니다. (왜 선택했는지 이유 생각, 각 구조의 장단점 고민)
 
 ### 📈 [상태 흐름 관점에서의 설계](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%93%88-%EC%83%81%ED%83%9C-%ED%9D%90%EB%A6%84-%EA%B4%80%EC%A0%90%EC%97%90%EC%84%9C%EC%9D%98-%EC%84%A4%EA%B3%84)
 
