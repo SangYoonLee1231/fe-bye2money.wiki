@@ -14,7 +14,7 @@
 
 - UI 기획서를 바탕으로 각 기능별 해야할 일(스토리 포인트)을 정리합니다.
 
- 📂 [컴포넌트 설계 및 프로젝트 디렉토리 설계](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%93%82-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%84%A4%EA%B3%84-%EB%B0%8F-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EC%84%A4%EA%B3%84)
+### 📂 [컴포넌트 설계 및 프로젝트 디렉토리 설계](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%93%82-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%84%A4%EA%B3%84-%EB%B0%8F-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EC%84%A4%EA%B3%84)
 
 - UI 기획서를 바탕으로 각 영역을 어떻게 컴포넌트로 나눌 것인지 고민하고 설계합니다.
 
