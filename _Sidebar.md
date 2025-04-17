@@ -6,6 +6,17 @@
 
 ### 📂 [컴포넌트 설계](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%93%82-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%84%A4%EA%B3%84)
 
+- 🧱 [Layout 및 내부 컴포넌트 설계](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%A7%B1-Layout-%EB%B0%8F-%EB%82%B4%EB%B6%80-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%84%A4%EA%B3%84)
+
+- 🧾 [NewEntryBar 및 하위 컴포넌트 설계](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%A7%BE-NewEntryBar-%EB%B0%8F-%ED%95%98%EC%9C%84-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%84%A4%EA%B3%84)
+
+- 🧾 [EntryList 및 관련 컴포넌트 설계](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%A7%BE-EntryList-%EB%B0%8F-%EA%B4%80%EB%A0%A8-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%84%A4%EA%B3%84)
+
+- 🧾 [CalendarPage 및 관련 컴포넌트 설계](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%A7%BE-CalendarPage-%EB%B0%8F-%EA%B4%80%EB%A0%A8-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%84%A4%EA%B3%84)
+
+- 📊 [StatsPage 및 관련 컴포넌트 설계 (10원칙 기반 + 핵심 로직 포함)](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%93%8A-StatsPage-%EB%B0%8F-%EA%B4%80%EB%A0%A8-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%84%A4%EA%B3%84-(10%EC%9B%90%EC%B9%99-%EA%B8%B0%EB%B0%98---%ED%95%B5%EC%8B%AC-%EB%A1%9C%EC%A7%81-%ED%8F%AC%ED%95%A8))
+
+
 ### 📂 [프로젝트 디렉토리 설계](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%93%82-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EC%84%A4%EA%B3%84)
 
 - <a href="https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%94%8D-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EC%84%A4%EA%B3%84-%EA%B8%B0%EC%A4%80%EC%9D%84-%EC%84%B8%EC%9A%B0%EA%B8%B0-%EC%9C%84%ED%95%9C-5%EA%B0%80%EC%A7%80-%EC%9E%90%EB%AC%B8-%EC%A7%88%EB%AC%B8">🔍 디렉토리 설계 기준을 세우기 위한 5가지 자문 질문</a>
