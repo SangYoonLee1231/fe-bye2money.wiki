@@ -1,6 +1,4 @@
 
-## 🧱 Layout 및 내부 컴포넌트 설계
-
 ```
 <Layout>
  ├─ <Header>
