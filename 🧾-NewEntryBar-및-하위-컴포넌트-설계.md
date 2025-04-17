@@ -29,7 +29,7 @@ Wise Wallet의 입력 바 영역은 사용자가 수입 또는 지출 내역을 
 | **6. 스타일** | `flex flex-wrap items-center gap-3 px-4 py-3 bg-white border-b` |
 | **7. 재사용성** | 편집 모드나 신규 입력에 모두 사용 |
 | **8. 조건부 렌더링?** | 필수 입력값 누락 시 confirm 버튼 비활성화 |
-| **9. 외부 API 연결?** | `dispatch({ type: 'ADD' | 'UPDATE', payload })` |
+| **9. 외부 API 연결?** | `dispatch({ type: 'ADD' \| 'UPDATE', payload })` |
 | **10. 테스트 가능성** | 필드 입력, 버튼 클릭에 따른 dispatch 동작 확인 가능 |
 
 ### 💡 핵심 로직
@@ -69,7 +69,7 @@ const handleConfirm = () => {
 |------|------|
 | **1. 왜 필요한가?** | 금액 입력 필드 및 지출/수입 토글 |
 | **2. 어디 위치?** | `components/form/AmountInput.tsx` |
-| **3. 어떤 상태?** | 상위에서 control (`type: 'income' | 'expense'`) |
+| **3. 어떤 상태?** | 상위에서 control (`type: 'income' \| 'expense'`) |
 | **4. 어떤 Props?** | `value`, `onChange`, `type`, `onToggleType` |
 | **5. 어떤 훅?** | `useEffect` (쉼표 포맷팅) |
 | **6. 스타일** | `relative`, 버튼: `absolute left-0` |
