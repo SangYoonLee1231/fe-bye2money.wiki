@@ -21,7 +21,9 @@
 
 - <a href="https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%94%8D-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EC%84%A4%EA%B3%84-%EA%B8%B0%EC%A4%80%EC%9D%84-%EC%84%B8%EC%9A%B0%EA%B8%B0-%EC%9C%84%ED%95%9C-5%EA%B0%80%EC%A7%80-%EC%9E%90%EB%AC%B8-%EC%A7%88%EB%AC%B8">🔍 디렉토리 설계 기준을 세우기 위한 5가지 자문 질문</a>
 
+<!--
 ### 📋 [최종 설계도 작성]()
+-->
 
 ___
 
