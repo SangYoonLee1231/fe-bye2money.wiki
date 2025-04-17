@@ -14,7 +14,7 @@
 
 - UI 기획서를 바탕으로 각 기능별 해야할 일(스토리 포인트)을 정리합니다.
 
-### 📈 [전역 데이터 설계](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%93%88-%EC%83%81%ED%83%9C-%ED%9D%90%EB%A6%84-%EA%B4%80%EC%A0%90%EC%97%90%EC%84%9C%EC%9D%98-%EC%84%A4%EA%B3%84)
+### 📈 [전역 데이터 설계](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%93%88-%EC%A0%84%EC%97%AD-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%84%A4%EA%B3%84)
 
 - 전역 데이터를 정의하고, 각각의 mock 데이터 구조를 생성합니다.
 
