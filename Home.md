@@ -24,6 +24,19 @@
 
 - 각 컴포넌트의 역할을 정리하고, 컴포넌트에 어떤 데이터가 필요할지 고민합니다.
 
+- 각 컴포넌트 설계
+
+  - 🧱 [Layout 및 내부 컴포넌트 설계](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%A7%B1-Layout-%EB%B0%8F-%EB%82%B4%EB%B6%80-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%84%A4%EA%B3%84)
+
+  - 🧾 [NewEntryBar 및 하위 컴포넌트 설계](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%A7%BE-NewEntryBar-%EB%B0%8F-%ED%95%98%EC%9C%84-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%84%A4%EA%B3%84)
+
+  - 🧾 [EntryList 및 관련 컴포넌트 설계](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%A7%BE-EntryList-%EB%B0%8F-%EA%B4%80%EB%A0%A8-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%84%A4%EA%B3%84)
+
+  - 🧾 [CalendarPage 및 관련 컴포넌트 설계](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%A7%BE-CalendarPage-%EB%B0%8F-%EA%B4%80%EB%A0%A8-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%84%A4%EA%B3%84)
+
+  - 📊 [StatsPage 및 관련 컴포넌트 설계](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%93%8A-StatsPage-%EB%B0%8F-%EA%B4%80%EB%A0%A8-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%84%A4%EA%B3%84)
+
+
 ### 📂 [프로젝트 디렉토리 설계](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%93%82-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EC%84%A4%EA%B3%84)
 
 - 설계한 컴포넌트 구조와 정리한 백로그를 바탕으로 디렉토리 설계, 라우팅 및 URL 설계를 작성합니다.
