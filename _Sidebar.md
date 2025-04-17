@@ -14,7 +14,7 @@
 
 - 🧾 [CalendarPage 및 관련 컴포넌트 설계](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%A7%BE-CalendarPage-%EB%B0%8F-%EA%B4%80%EB%A0%A8-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%84%A4%EA%B3%84)
 
-- 📊 [StatsPage 및 관련 컴포넌트 설계 (10원칙 기반 + 핵심 로직 포함)](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%93%8A-StatsPage-%EB%B0%8F-%EA%B4%80%EB%A0%A8-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%84%A4%EA%B3%84-(10%EC%9B%90%EC%B9%99-%EA%B8%B0%EB%B0%98---%ED%95%B5%EC%8B%AC-%EB%A1%9C%EC%A7%81-%ED%8F%AC%ED%95%A8))
+- 📊 [StatsPage 및 관련 컴포넌트 설계](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%93%8A-StatsPage-%EB%B0%8F-%EA%B4%80%EB%A0%A8-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%84%A4%EA%B3%84)
 
 
 ### 📂 [프로젝트 디렉토리 설계](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%93%82-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EC%84%A4%EA%B3%84)
