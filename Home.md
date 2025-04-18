@@ -71,6 +71,8 @@
 
 <br/>
 
-## ⚠️ ERROR Note
+## ⚠️ ERROR Note & 고민 기록
+
+- <a href="https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%93%9A-%60fetch---Promise%60---%60Context-API---useReducer%60-%EA%B8%B0%EB%B0%98-%EA%B5%AC%EC%A1%B0%EB%A5%BC-%EC%84%A0%ED%83%9D%ED%95%9C-%EB%B0%B0%EA%B2%BD">📚 `fetch Promise` `Context API useReducer` 기반 구조를 선택한 배경</a>
 
 <!-- * [📚 ]() -->
