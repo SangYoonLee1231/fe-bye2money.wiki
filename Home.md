@@ -8,7 +8,7 @@
 
 <br/>
 
-## 📁 프로젝트 설계
+## 📁 프로젝트 설계도
 
 설계 과정에서 <a href="https://github.com/Nago730/fe-bye2money/wiki">동료 Nago가 정리해준 설계 가이드</a>를 참고했음을 밝힙니다.
 
@@ -49,7 +49,7 @@
 
 - 해당 방식을 선택한 이유와 장단점을 알아봅니다.
 
-## [📄 데이터 흐름 설계](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%93%84-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%9D%90%EB%A6%84-%EC%84%A4%EA%B3%84)
+### [📄 데이터 흐름 설계](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%93%84-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%9D%90%EB%A6%84-%EC%84%A4%EA%B3%84)
 
 - 컴포넌트에 쓰일 상태의 흐름을 설계합니다.
 
