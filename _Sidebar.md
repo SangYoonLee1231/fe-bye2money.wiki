@@ -29,7 +29,7 @@
 
 ___
 
-## 🖋️ [학습 일지 (고민과 해결)](https://github.com/SangYoonLee1231/fe-bye2money/wiki#%EF%B8%8F-%ED%95%99%EC%8A%B5-%EC%9D%BC%EC%A7%80-%EA%B3%A0%EB%AF%BC%EA%B3%BC-%ED%95%B4%EA%B2%B0)
+## 🖋️ [학습 일지 (고민과 해결)](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%96%8B%EF%B8%8F-%ED%95%99%EC%8A%B5-%EC%9D%BC%EC%A7%80-(%EA%B3%A0%EB%AF%BC%EA%B3%BC-%ED%95%B4%EA%B2%B0))
 
 ## ⚠️ ERROR Note
 
