@@ -18,8 +18,6 @@ Wise Wallet 프로젝트는 단순한 UI 표시를 넘어, 사용자의 입력 �
 | `fetch + Promise` | 가벼운 서버 통신, 라이브러리 최소화 |
 | `Context API` | 전역 상태 공유 |
 | `useReducer` | 복잡한 상태 변경을 명시적이고 예측 가능하게 처리 |
-| `EntryFormContext` | 입력 중 상태 유지 (페이지 전환, 수정 모드 등) |
-| `useEntryActions()` | 통신 + 상태 갱신을 하나의 API로 추상화 |
 
 ---
 
