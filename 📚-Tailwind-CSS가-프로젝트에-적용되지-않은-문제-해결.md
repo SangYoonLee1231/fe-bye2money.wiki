@@ -20,8 +20,8 @@
 
 ### 📦 에러 해결과 관련된 유용한 개발 객념
 
-- Vite 프로젝트가 `package.json` 에 `"type": "module"` 설정을 가지고 있을 경우
-- `postcss.config.js`의 CommonJS 문맥 (`module.exports`) 은 오류 발생
+- Vite 프로젝트가 `package.json` 에 `"type": "module"` 설정을 가지고 있을 경우  
+  `postcss.config.js`의 CommonJS 문맥 (`module.exports`) 은 오류 발생
 - Tailwind v4의 경우, `tailwindcss`만으로는 PostCSS 플랫시마드로 사용 불가 => `@tailwindcss/postcss` 필요
 
 ---
