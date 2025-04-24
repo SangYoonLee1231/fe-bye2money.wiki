@@ -4,7 +4,7 @@
 
 - 프로젝트 루트에서 JSON Server를 띄우려 했지만 파일을 찾지 못함
 
-```ts
+```
 npx json-server --watch db.json --port 4000
 ```
 
