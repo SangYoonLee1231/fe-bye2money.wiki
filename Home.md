@@ -75,6 +75,7 @@
 
 - <a href="https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%93%9A-%60fetch---Promise%60---%60Context-API---useReducer%60-%EA%B8%B0%EB%B0%98-%EA%B5%AC%EC%A1%B0%EB%A5%BC-%EC%84%A0%ED%83%9D%ED%95%9C-%EB%B0%B0%EA%B2%BD">📚 `fetch Promise` `Context API useReducer` 기반 구조를 선택한 배경</a>
 - <a href="https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%93%9A-Tailwind-CSS%EA%B0%80-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90-%EC%A0%81%EC%9A%A9%EB%90%98%EC%A7%80-%EC%95%8A%EC%9D%80-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0">📚 Tailwind CSS가 프로젝트에 적용되지 않은 문제 해결</a>
+- <a href="https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%93%9A-JSON-Server-%EC%97%90%EB%9F%AC-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95">📚 JSON 서버 에러 해결 과정</a>
 
 <!-- * [📚 ]() -->
 
